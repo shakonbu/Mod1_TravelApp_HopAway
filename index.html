@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HopAway</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">   
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Roboto+Slab:wght@100..900&family=Edu+SA+Beginner:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> 
+    <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"> -->
+    <link href="https://fonts.googleapis.com/css?family=Rancho&effect=fire-animation" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Edu+SA+Beginner:wght@400..700&family=Merienda:wght@300..900&family=Roboto+Slab:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet"s
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/5.3.3/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+    </style>
+</head> 
+<body>
+<div class="icon-bar">
+  <a href="#" class="facebook"><i class="fa fa-facebook"></i></a>
+  <a href="#" class="twitter"><i class="fa fa-twitter"></i></a> 
+  <a href="#" class="google"><i class="fa fa-google"></i></a> 
+  <a href="#" class="linkedin"><i class="fa fa-linkedin"></i></a>
+  <a href="#" class="youtube"><i class="fa fa-youtube"></i></a> 
+</div>
+<div class="backToTop">
+    <a href="#top"><i class="fa fa-chevron-circle-up" style="font-size:2.5rem"  data-bs-toggle="tooltip" title="Scroll me to top!"></i></a>
+</div>
+<div class="container-fluid" id="top">
+    <nav class="navbar navbar-expand-sm navbar bg-light" id="topnav">
+        <div class="container-fluid topmenu">
+            <!-- <a class="navbar-brand" href="javascript:void(0)">Logo</a> -->
+             <div class="d-flex logoPart">
+                
+                <div class="flex-shrink-0">
+                    <img src="HopAway_icon.jpg" alt="H" />
+                </div>
+                <div class="flex-grow-1">
+                    <img src="HopAway_NeonText.png" alt="HopAway" /><br>
+                    <label class="LogoText">
+                         Stress Off.Take Off
+                        </label>
+                        
+                    <!-- <label class="LogoCaption">Stress Off.Take Off</label> -->
+                </div>
+             </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-light"  data-bs-toggle="collapse" data-bs-target="#hotels" href="javascript:void(0)">Hotels</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" data-bs-toggle="collapse" data-bs-target="#homeApt" href="javascript:void(0)">Homes & Apts</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" data-bs-toggle="collapse" data-bs-target="#flights" href="javascript:void(0)">Flights</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" data-bs-toggle="collapse" data-bs-target="#trains" href="javascript:void(0)">Trains</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" data-bs-toggle="collapse" data-bs-target="#airportTrans" href="javascript:void(0)">Air Trasfer</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="text" placeholder="Search">
+                    <button class="btn btn-primary" type="button">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- <div class="row banner">
+        <div class="col-sm-2" >
+            <div class="d-flex logoPart">
+                
+                <div class="flex-shrink-0">
+                    <img src="HopAway_icon.png" alt="H" />
+                </div>
+                <div class="flex-grow-1">
+                    <img src="HopAway_LogoText.png" alt="HopAway" /><br>
+                    <label class="LogoText">
+                         Stress Off.Take Off
+                        </label>
+                    <!-- <label class="LogoCaption">Stress Off.Take Off</label>
+                </div>
+             </div>
+        </div>
+        <div class="col-sm-4">
+             <a href="#" alt=""><i class="fa fa-flag"></i>Select Language</a>
+        </div>
+        <div class="col-sm-2">
+            <a href="#" alt=""><i class="fa fa-flag"></i>Select Language</a>
+        </div>
+        <div class="col-sm-2">
+            <!-- <a href="#" alt="profile"><i class="fa fa-flag" /></a> 
+        </div>
+        <div class="col-sm-2">
+
+        </div>
+    </div> -->
+</div>
+<div class="background-wrapper">
+    <div class="container">
+        <div class="MenuOuter"id="accordion">
+                <div class="rounded-3 menuPanel text-center">
+                    <button type="button" class="btn btn-default" data-bs-toggle="collapse" data-bs-target="#hotels">Hotels</button>
+                    <button type="button" class="btn btn-default" data-bs-toggle="collapse" data-bs-target="#homeApt"> <span class="spinner-border spinner-border-sm">
+                        </span>Homes & Apts</button>
+                    <button type="button" class="btn btn-default" data-bs-toggle="collapse" data-bs-target="#flights">Flights</button>
+                    <button type="button" class="btn btn-default" data-bs-toggle="collapse" data-bs-target="#trains">Trains</button>
+                    <button type="button" class="btn btn-default" data-bs-toggle="collapse" data-bs-target="#airportTrans">Airport Transfer</button>
+                </div>
+            <div class="rounded-3 HMenu">
+                
+                <div id="hotels" class="collapse show hotels" data-bs-parent="#accordion">
+                  <form>
+                    <div id="stays">
+                        <div class="row text-center">
+                            <div class="col-sm-12 align-items-center">
+                                <span class="h3">Hotels</span>                                
+                            </div>                            
+                        </div>
+                        <button type="button" class="btn btn-outline-light text-dark rounded-pill" data-bs-toggle="collapse" data-bs-target="#Overnight"btn"> Overnight Stays</button>
+                        <button type="button" class="btn btn-outline-light text-dark rounded-pill" data-bs-toggle="collapse" data-bs-target="#Dayuse""> Day Use Stays</button>
+                        <div id="Overnight" class="collapse show" data-bs-parent="#stays">
+                            <div class="row">
+                                 <div class="col-sm-6">
+                                    <div class="form-floating mb-3 mt-3">
+                                        <i class="fa fa-search search-icon"></i>
+                                        <select class="form-control search-input" id="cls" name="sellist">
+                                            <option>Chennai</option>
+                                            <option>Dhubai</option>
+                                            <option>Canada</option>
+                                            <option>Germany</option>
+                                        </select>
+                                        <!-- <label for="cls" class="form-label">Select list (select one):</label> -->
+                                    </div>
+                                </div>     
+                                <div class="col-sm-3">
+                                    <div class="form-floating mb-3 mt-3">
+                                        <input type="date" class="form-control" id="frmDt" placeholder="Date From" name="DateFrom">                                    
+                                        <label for="frmDt" class="form-label">Date From</label>
+                                    </div>
+                                </div>
+                                <div class="col-sm-3">
+                                    <div class="form-floating mb-3 mt-3">
+                                        <input type="date" class="form-control" id="toDt" placeholder="Date To" name="DateTo">                                    
+                                        <label for="toDt" class="form-label">Date To</label>
+                                    </div>
+                                </div>
+                            </div>                            
+                            <div class="row">                                
+                                <div class="col-sm-3">
+                                    <div class="form-floating mb-3 mt-3">
+                                        <input type="number" class="form-control" id="cntAdult" placeholder="Adult Count" name="adCnt">                                    
+                                        <label for="cntAdult" class="form-label">Adult Count</label>
+                                    </div>
+                                </div>
+                                <div class="col-sm-3">
+                                     <div class="form-floating mb-3 mt-3">
+                                        <input type="number" class="form-control" id="cntChild" placeholder="Children Count" name="chdCnt">                                    
+                                        <label for="cntChild" class="form-label">Children Count</label>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                     <div class="form-floating mb-3 mt-3">
+                                        <input type="number" class="form-control" id="cntRoom" placeholder="No.of Rooms" name="noofrooms">                                    
+                                        <label for="cntRoom" class="form-label">No.of Rooms</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="Dayuse" class="collapse" data-bs-parent="#stays">
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <div class="form-floating mb-3 mt-3">
+                                        <span><mark>Day Use Stays </mark>are inexpensive, 4-12 hour room rentals that are not overnight. Your check-in and check-out will be on the same date.</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                 <div class="col-sm-6">
+                                    <div class="form-floating mb-3 mt-3">
+                                        <i class="fa fa-search search-icon"></i>
+                                        <select class="form-control search-input" id="cls" name="sellist">
+                                            <option>Chennai</option>
+                                            <option>Dhubai</option>
+                                            <option>Canada</option>
+                                            <option>Germany</option>
+                                        </select>
+                                        <!-- <label for="cls" class="form-label">Select list (select one):</label> -->
+                                    </div>
+                                </div>     
+                                <div class="col-sm-6">
+                                    <div class="form-floating mb-3 mt-3">
+                                        <input type="date" class="form-control" id="selDt" placeholder="Select Date" name="SelDate">                                    
+                                        <label for="selDt" class="form-label">Select Date | Same day checkout</label>
+                                    </div>
+                                </div>                                
+                            </div>                            
+                            <div class="row">                                
+                                <div class="col-sm-3">
+                                    <div class="form-floating mb-3 mt-3">
+                                        <input type="number" class="form-control" id="cntAdult" placeholder="Adult Count" name="adCnt">                                    
+                                        <label for="cntAdult" class="form-label">Adult Count</label>
+                                    </div>
+                                </div>
+                                <div class="col-sm-3">
+                                     <div class="form-floating mb-3 mt-3">
+                                        <input type="number" class="form-control" id="cntChild" placeholder="Children Count" name="chdCnt">                                    
+                                        <label for="cntChild" class="form-label">Children Count</label>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                     <div class="form-floating mb-3 mt-3">
+                                        <input type="number" class="form-control" id="cntRoom" placeholder="No.of Rooms" name="noofrooms">                                    
+                                        <label for="cntRoom" class="form-label">No.of Rooms</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row text-center">
+                            <div class="col-sm-12 align-items-center">
+                                <div class="form-floating mb-3 mt-3">
+                                    <button type="button" class="btn btn-primary"> Search Hotels</button>
+                                </div>
+                            </div>                            
+                        </div>
+                    </div>
+                    </form>
+                </div>
+                
+                <div id="homeApt" class="collapse homeApt" data-bs-parent="#accordion">
+                    <div class="progress">
+                        <div class="progress-bar" style="width:70%">70%</div>
+                    </div>
+                </div>
+                
+                <div id="flights" class="collapse flights" data-bs-parent="#accordion">
+                    <form>
+                        <div id="flightsTrip">
+                            <div class="row text-center">
+                                <div class="col-sm-12 align-items-center">                                    
+                                    <span class="h3">Flights</span>                                     
+                                </div>                            
+                            </div>
+                        <button type="button" class="btn btn-outline-light text-dark rounded-pill" data-bs-toggle="collapse" data-bs-target="#OneWay"> One-way</button>
+                        <button type="button" class="btn  btn-outline-light text-dark  rounded-pill" data-bs-toggle="collapse" data-bs-target="#RoundTrip"> Round-trip</button>
+                        <div id="OneWay" class="collapse show" data-bs-parent="#flightsTrip">
+                            <div class="row">
+                            <div class="col-sm-6">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="text" class="form-control" id="flyfrom" placeholder="Flying From" name="email">
+                                    <label for="flyfrom" class="form-label">Flying From</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="text" class="form-control" id="flyTo" placeholder="Flying To" name="pswd">
+                                    <label for="flyTo" class="form-label">Flying To</label>
+                                </div>
+                            </div>
+                            </div>
+                            <div class="row">
+                            <div class="col-sm-6">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="date" class="form-control" id="dept" placeholder="Departure" name="email">                                    
+                                    <label for="dept" class="form-label">Departure</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="number" class="form-control" id="psnger" placeholder="1 Passenger" name="pswd">
+                                    <label for="psnger" class="form-label">1 Passenger</label>
+                                </div>
+                            </div>
+                            </div>
+                            <div class="row">
+                            <div class="col-sm-12">
+                                <div class="form-floating mb-3 mt-3">
+                                    <select class="form-select" id="cls" name="sellist">
+                                        <option>Economy</option>
+                                        <option>Premium Economy</option>
+                                        <option>Business</option>
+                                        <option>First</option>
+                                    </select>
+                                    <label for="cls" class="form-label">Select list (select one):</label>
+                                </div>
+                            </div>                            
+                            </div>
+                        </div>
+                        <div id="RoundTrip" class="collapse" data-bs-parent="#flightsTrip">
+                            <div class="row">
+                            <div class="col-sm-6">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="text" class="form-control" id="flyfrom" placeholder="Flying From" name="email">
+                                    <label for="flyfrom" class="form-label">Flying From</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="text" class="form-control" id="flyTo" placeholder="Flying To" name="pswd">
+                                    <label for="flyTo" class="form-label">Flying To</label>
+                                </div>
+                            </div>
+                            </div>
+                            <div class="row">
+                            <div class="col-sm-3">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="date" class="form-control" id="dept" placeholder="Departure" name="email">                                    
+                                    <label for="dept" class="form-label">Departure</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-3">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="date" class="form-control" id="ret" placeholder="Departure" name="email">                                    
+                                    <label for="ret" class="form-label">Return</label>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-6">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="number" class="form-control" id="psnger" placeholder="1 Passenger" name="pswd">
+                                    <label for="psnger" class="form-label">1 Passenger</label>
+                                </div>
+                            </div>
+                            </div>
+                            <div class="row">
+                            <div class="col-sm-12">
+                                <div class="form-floating mb-3 mt-3">
+                                    <select class="form-select" id="cls" name="sellist">
+                                        <option>Economy</option>
+                                        <option>Premium Economy</option>
+                                        <option>Business</option>
+                                        <option>First</option>
+                                    </select>
+                                    <label for="cls" class="form-label">Select list (select one):</label>
+                                </div>
+                            </div>                            
+                            </div>
+                        </div>
+                         <div class="row text-center">
+                                 <div class="col-sm-12 align-items-center">
+                                     <div class="form-floating mb-3 mt-3">
+                                       <button type="button" class="btn btn-primary"> Search Flights</button>
+                                    </div>
+                                </div>                            
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                
+                <div id="trains" class="collapse trains" data-bs-parent="#accordion">
+                     <form>
+                        <div id="trainTrip">
+                            <div class="row text-center">
+                                <div class="col-sm-12 align-items-center">                                    
+                                    <span class="h3">Trains</span>                                     
+                                </div>                            
+                            </div>
+                        <button type="button" class="btn btn-outline-light text-dark rounded-pill" data-bs-toggle="collapse" data-bs-target="#OneWayTr"> One-way</button>
+                        <button type="button" class="btn  btn-outline-light text-dark  rounded-pill" data-bs-toggle="collapse" data-bs-target="#RoundTripTr"> Round-trip</button>
+                        <div id="OneWayTr" class="collapse show" data-bs-parent="#trainTrip">
+                            <div class="row">
+                            <div class="col-sm-6">
+
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="text" class="form-control" id="jrnyfrom" placeholder="Journey From" name="email">
+                                    <label for="jrnyfrom" class="form-label">Journey From</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="text" class="form-control" id="jrnyTo" placeholder="Journey To" name="pswd">
+                                    <label for="jrnyTo" class="form-label">Journey To</label>
+                                </div>
+                            </div>
+                            </div>
+                            <div class="row">
+                            <div class="col-sm-6">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="date" class="form-control" id="deptDate" placeholder="Departure" name="email">                                    
+                                    <label for="deptDate" class="form-label">Departure</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="number" class="form-control" id="psnger" placeholder="1 Passenger" name="pswd">
+                                    <label for="psnger" class="form-label">1 Passenger</label>
+                                </div>
+                            </div>
+                            </div>
+                            <div class="row">
+                            <div class="col-sm-12">
+                                <div class="form-floating mb-3 mt-3">
+                                    <select class="form-select" id="selCoachType" name="selCoachType">
+                                        <option>General</option>
+                                        <option>Sleeper</option>
+                                        <option>First Class</option>
+                                        <option>3AC</option>
+                                        <option>2AC</option>
+                                        <option>Sleeper</option>
+                                    </select>
+                                    <label for="selCoachType" class="form-label">Coach Type (select one):</label>
+                                </div>
+                            </div>                            
+                            </div>
+                        </div>
+                        <div id="RoundTripTr" class="collapse" data-bs-parent="#trainTrip">
+                            <div class="row">
+                            <div class="col-sm-6">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="text" class="form-control" id="jrnyfromRet" placeholder="Journey From" name="email">
+                                    <label for="jrnyfromRet" class="form-label">Journey From</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="text" class="form-control" id="jrnyToRet" placeholder="Journey To" name="pswd">
+                                    <label for="jrnyToRet" class="form-label">Journey To</label>
+                                </div>
+                            </div>
+                            </div>
+                            <div class="row">
+                            <div class="col-sm-3">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="date" class="form-control" id="dept" placeholder="Departure" name="email">                                    
+                                    <label for="dept" class="form-label">Departure</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-3">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="date" class="form-control" id="ret" placeholder="Departure" name="email">                                    
+                                    <label for="ret" class="form-label">Return</label>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-6">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="number" class="form-control" id="psnger" placeholder="1 Passenger" name="pswd">
+                                    <label for="psnger" class="form-label">1 Passenger</label>
+                                </div>
+                            </div>
+                            </div>
+                            <div class="row">
+                            <div class="col-sm-12">
+                                <div class="form-floating mb-3 mt-3">
+                                    <select class="form-select" id="selCoachType" name="selCoachType">
+                                        <option>General</option>
+                                        <option>Sleeper</option>
+                                        <option>First Class</option>
+                                        <option>3AC</option>
+                                        <option>2AC</option>
+                                        <option>Sleeper</option>
+                                    </select>
+                                    <label for="selCoachType" class="form-label">Coach Type (select one):</label>
+                                </div>
+                            </div>                            
+                            </div>
+                        </div>
+                         <div class="row text-center">
+                                 <div class="col-sm-12 align-items-center">
+                                     <div class="form-floating mb-3 mt-3">
+                                       <button type="button" class="btn btn-primary"> Search Trains</button>
+                                    </div>
+                                </div>                            
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                
+                <div id="airportTrans" class="collapse airTrans" data-bs-parent="#accordion">
+                     <form>
+                        <div id="airTrans">
+                            <div class="row text-center">
+                                <div class="col-sm-12 align-items-center">                                    
+                                    <span class="h3">Airport Transfer</span>                                     
+                                </div>                            
+                            </div>
+                        <button type="button" class="btn btn-outline-light text-dark rounded-pill" data-bs-toggle="collapse" data-bs-target="#frmAirport"> From Airport</button>
+                        <button type="button" class="btn  btn-outline-light text-dark  rounded-pill" data-bs-toggle="collapse" data-bs-target="#toAirport"> To Airport</button>
+                        <div id="frmAirport" class="collapse show" data-bs-parent="#airTrans">
+                            <div class="row">
+                                <div class="col-sm-6">                                
+                                    <div class="form-floating mb-3 mt-3">
+                                        <input type="text" class="form-control" id="pickup" placeholder="Pickup Airport" name="pickup">
+                                        <label for="pickup" class="form-label">Pickup Airport</label>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="form-floating mt-3 mb-3">
+                                        <input type="text" class="form-control" id="destTransfer" placeholder="Destination Location" name="destTransfer">
+                                        <label for="destTransfer" class="form-label">Destination Location</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                            <div class="col-sm-3">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="date" class="form-control" id="pkupDt" placeholder="Pick-Uup Date" name="pkupDt">                                    
+                                    <label for="pkupDt" class="form-label">Pick-Uup Date</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-3">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="time" class="form-control" id="pkupTime" placeholder="Time" name="pkupTime">
+                                    <label for="pkupTime" class="form-label">Time</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="number" class="form-control" id="psngCnt" placeholder="Passenger Count" name="psngCnt">
+                                    <label for="psngCnt" class="form-label">Passenger Count</label>
+                                </div>
+                            </div>
+                            </div>                           
+                        </div>
+                        <div id="toAirport" class="collapse" data-bs-parent="#airTrans">
+                            <div class="row">
+                            <div class="col-sm-6">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="text" class="form-control" id="pkupLoc" placeholder="Pick-up Location" name="pkupLoc">
+                                    <label for="pkupLoc" class="form-label">Pick-up Location</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="text" class="form-control" id="destAirport" placeholder="Destination Airport" name="destAirport">
+                                    <label for="destAirport" class="form-label">Destination Airport</label>
+                                </div>
+                            </div>
+                            </div>
+                           <div class="row">
+                            <div class="col-sm-3">
+                                <div class="form-floating mb-3 mt-3">
+                                    <input type="date" class="form-control" id="pkupDt" placeholder="Pick-Uup Date" name="pkupDt">                                    
+                                    <label for="pkupDt" class="form-label">Pick-Uup Date</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-3">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="time" class="form-control" id="pkupTime" placeholder="Time" name="pkupTime">
+                                    <label for="pkupTime" class="form-label">Time</label>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="form-floating mt-3 mb-3">
+                                    <input type="number" class="form-control" id="psngCnt" placeholder="Passenger Count" name="psngCnt">
+                                    <label for="psngCnt" class="form-label">Passenger Count</label>
+                                </div>
+                            </div>
+                            </div>                             
+                        </div>
+                         <div class="row text-center">
+                                 <div class="col-sm-12 align-items-center">
+                                     <div class="form-floating mb-3 mt-3">
+                                       <button type="button" class="btn btn-primary"> Search </button>
+                                    </div>
+                                </div>                            
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container-fluid TopDestInD">
+    <div class="row text-center">
+        <div class="col-sm-12 align-items-center">                                    
+            <span class="h3">Top destinations in India</span>                                     
+        </div>                            
+    </div>
+    <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2"></button>                
+            </div>
+            <!-- Wrapper for slides -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="row">
+                    <div class="col-sm-3">
+                        <img src="New Delhi and NCR.jpg" alt="Gift Hamper" class="topsdestInd rounded-4">
+                        <h5>New Delhi and NCR</h5>
+                        <p>12,786 accommodations</p>
+                    </div>
+                    <div class="col-sm-3">
+                        <img src="Goa.jpg" alt="Same Day Delivery" class="topsdestInd rounded-4">
+                        <h5>Goa</h5>
+                        <p>9,254 accommodations</p>                       
+                    </div>
+                    <div class="col-sm-3">
+                        <img src="Bangalore.jpg" alt="Gifts & Cakes" class="topsdestInd rounded-4">            
+                        <h5>Bangalore</h5>
+                        <p>,372 accommodations</p>                        
+                    </div>
+                    <div class="col-sm-3">
+                        <img src="Mumbai.jpg" alt="Gift Hamper" class="topsdestInd rounded-4">                        
+                        <h5>Mumbai</h5>
+                        <p>4,177 accommodations</p>                        
+                    </div>
+                    </div>
+                </div>
+      
+                <div class="carousel-item">
+                    <div class="row">
+                        <div class="col-sm-3">
+                            <img src="Hyderabad.jpg" alt="Same Day Delivery" class="topsdestInd rounded-4">
+                            <h5>Hyderabad</h5>
+                            <p>2,735 accommodations</p>                        
+                        </div>
+                        <div class="col-sm-3">
+                            <img src="Chennai.jpg" alt="Gifts & Cakes" class="topsdestInd rounded-4">                            
+                            <h5>Chennai</h5>
+                            <p>2,832 accommodations</p>                        
+                        </div>
+                        <div class="col-sm-3">
+                            <img src="Jaipur.jpg" alt="Gift Hamper" class="topsdestInd rounded-4">                             
+                            <h5>Jaipur</h5>
+                            <p>3,082 accommodations</p>                        
+                        </div>
+                        <div class="col-sm-3">
+                            <img src="Varanasi.jpg" alt="Same Day Delivery" class="topsdestInd rounded-4">
+                            <h5>Varanasi</h5>
+                            <p>2,000 accommodations</p>
+                        </div> 
+                    </div>                    
+                </div>             
+                <div class="carousel-item">
+                    <div class="row">
+                        <div class="col-sm-3">
+                            <img src="Pondicherry.jpg" alt="Gifts & Cakes" class="topsdestInd rounded-4">
+                            <h5>Pondicherry</h5>
+                            <p>1,596 accommodations</p>
+                        </div>
+                        <div class="col-sm-3">
+                            <img src="Kochi.jpg" alt="Same Day Delivery" class="topsdestInd rounded-4">
+                            <h5>Kochi</h5>
+                            <p>2,165 accommodations</p>
+                        </div>                         
+                        <div class="col-sm-3">
+                            <img src="Pune.jpg" alt="Gifts & Cakes" class="d-block topsdestInd rounded-4">
+                            <h5>Pune</h5>
+                            <p>2,494 accommodations</p>                            
+                        </div>
+                    </div>
+            </div>                 
+            
+
+            <!-- Left and right controls/icons -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+    </div>
+    </div>
+</div>   
+<div class="container">
+    <div class="mt-4 p-5 rounded-4 SubsAd">
+        <h4>Book 2 more to unlock Silver! <span class="float-end"><img src="VIP_Bonus.PNG" alt="VIP Bonus"/></span> </h4>
+        <p>Enjoy exclusive deals and benefits every time you book hotels, flights, or activities.</p> 
+  </div>
+</div>
+<div class="container featHomes">
+    <h2>Featured homes recommended for you</h2>
+  <br>
+  <!-- Nav pills -->
+  <ul class="nav nav-pills" role="tablist">
+    <li class="nav-item">
+      <a class="nav-link active" data-bs-toggle="pill" href="#newDelhi">New Delhi and NCR</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" data-bs-toggle="pill" href="#goa">Goa</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" data-bs-toggle="pill" href="#bang">Bangalore</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" data-bs-toggle="pill" href="#mumbai">Mumbai</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" data-bs-toggle="pill" href="#hyd">Hyderabad</a>
+    </li>
+  </ul>
+
+  <!-- Tab panes -->
+  <div class="tab-content">
+    <div id="newDelhi" class="container tab-pane active"><br>
+        <div class="row">
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="stayVista.webp" alt="stay vista" class="">
+                    <div class="card-body">
+                        <h6>StayVista Residences</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                    
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Gurugram, New Delhi and NCR</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR2,516.54</p>
+                    </div>
+                </div>        
+            </div>
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Wongdhen_House.webp" alt="stay vista" class="">
+                    <div class="card-body">
+                        <h6>Wongdhen House</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                    
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>North Delhi, New Delhi and NCR</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR2,350</p>
+                    </div>
+                </div>        
+            </div>
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Sharang_stays.webp" alt="stay vista" class="cardImg">
+                    <div class="card-body">
+                        <h6>Sharang stays</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                    
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Greater Noida, New Delhi & NCR</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR1,836.53</p>
+                    </div>
+                </div>        
+            </div>
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Red_Maple.webp" alt="stay vista" class="cardImg">
+                    <div class="card-body">
+                        <h6>Red Maple Bed and Breakfast</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                    
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>South Delhi, New Delhi and NCR</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR3,252.5</p>
+                    </div>
+                </div>        
+            </div>
+        </div>      
+    </div>
+    <div id="goa" class="container tab-pane fade"><br>
+      <div class="row">
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Agonda_Paradise.webp" alt="stay vista" class="">
+                    <div class="card-body">
+                        <h6>Agonda Paradise</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                    
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Agonda, Goa</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR3,375.96</p>
+                    </div>
+                </div>        
+            </div>
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Casshew_Garden_Homestay.webp" alt="stay vista" class="">
+                    <div class="card-body">
+                        <h6>Cashew Garden Homestay</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                    
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Agonda, Goa</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR1,200.97</p>
+                    </div>
+                </div>        
+            </div>            
+        </div>
+    </div>
+    <div id="bang" class="container tab-pane fade"><br>
+       <div class="row">
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="RDs_Nature_Retreat.webp" alt="stay vista" class="cardImg">
+                    <div class="card-body">
+                        <h6>RD's Nature Retreat</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                            
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Other, Bangalore</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR8,389.4</p>
+                    </div>
+                </div>        
+            </div>
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="278_Home_Tales.jpg" alt="stay vista" class="cardImg">
+                    <div class="card-body">
+                        <h6>278 Home Tales</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                    
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Kormangala, Bangalore</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR1,749.19</p>
+                    </div>
+                </div>        
+            </div>
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Hues_Stay_Luxury_Rooms.webp" alt="stay vista" class="cardImg">
+                    <div class="card-body">
+                        <h6>Hues Stay Luxury Rooms</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                            
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Whitefield, Bangalore</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR1,090.5</p>
+                    </div>
+                </div>        
+            </div>
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Royal_Dreamy_Nest.webp" alt="stay vista" class="cardImg">
+                    <div class="card-body">
+                        <h6>Royal Dreamy Nest HSR Layout</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                    
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Kormangala, Bangalore</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR3,570.9</p>
+                    </div>
+                </div>        
+            </div>
+        </div>     
+    </div>
+    <div id="mumbai" class="container tab-pane fade"><br>
+       <div class="row">
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Lotus_Deluxe_Rooms.webp" alt="stay vista" class="">
+                    <div class="card-body">
+                        <h6>Lotus deluxe rooms</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                            
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Arnala Beach, Mumbai</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR1636.54</p>
+                    </div>
+                </div>        
+            </div>
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="The_Myriad_Busines_Hotels.webp" alt="stay vista" class="">
+                    <div class="card-body">
+                        <h6>The Myriad Business Hotels</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                    
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Mira Bhayanda, Mumbai</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR2,266</p>
+                    </div>
+                </div>        
+            </div>
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Sparks_Fly_Serviced_Apts.webp" alt="stay vista" class="cardImg">
+                    <div class="card-body">
+                        <h6>Sparks Fly Serviced apts kharghar</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                            
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Navi Mumbai, Mumbai</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR2,323.76</p>
+                    </div>
+                </div>        
+            </div>           
+        </div>     
+    </div>
+    <div id="hyd" class="container tab-pane fade"><br>
+       <div class="row">
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Comfort_Prime.jpg" alt="stay vista" class="cardImg">
+                    <div class="card-body">
+                        <h6>Comfort Prime</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                            
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Rajiv Gandhi Airport, Hyderabad</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR1,699.54</p>
+                    </div>
+                </div>        
+            </div>
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="SID_Royale.webp" alt="stay vista" class="cardImg">
+                    <div class="card-body">
+                        <h6>SID Royale</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                    
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Gachibowli, Hyderabad</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR2,310.11</p>
+                    </div>
+                </div>        
+            </div>
+            <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Unique_Homestays.webp" alt="stay vista" class="cardImg">
+                    <div class="card-body">
+                        <h6>UNIQUE HOMESTAYS</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                            
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Gachibowli, Hyderabad</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR1,665.7</p>
+                    </div>
+                </div>        
+            </div>
+              <div class="col-sm-3">
+                <div class="card" style="width:300px">
+                    <img src="Athidhi_Hotel_And_Suites.webp" alt="stay vista" class="cardImg">
+                    <div class="card-body">
+                        <h6>ATHIDHI HOTEL & SUITES</h6>
+                        <p><span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>
+                            <span class="fa fa-star checked"></span>                            
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="text-primary locText"><b>Gachibowli, Hyderabad</b></span>
+                        </p>
+                        <p>Per night before taxes and fees</p>
+                        <p>INR2,040.75</p>
+                    </div>
+                </div>        
+            </div>           
+        </div>     
+    </div>
+  </div>
+</div>
+<div class="container-fluid endPanel">
+    <div class="endPanelTbl">
+    <table class="table table-borderless TBL">
+        <thead>
+            <tr>
+                <th>Help</th>
+                <th>Company</th>
+                <th>Destinations</th>
+                <th>Partner with us</th>
+                <th>Get the app</th>
+            </tr>
+        </thead>
+        <tbody>     
+            <tr><td></td><td></td><td></td><td></td><td></td></tr>       
+            <!-- <tr><td></td><td></td><td></td><td></td><td></td></tr>       
+            <tr><td></td><td></td><td></td><td></td><td></td></tr>       
+            <tr><td></td><td></td><td></td><td></td><td></td></tr>        -->
+            <tr>
+                <td>Help center</td>
+                <td>About us</td>
+                <td>Countries/Territories</td>
+                <td>YCS partner portal</td>
+                <td>IOS app</td>
+            </tr>
+            <tr>
+                <td>FAQs</td>
+                <td>Careers</td>
+                <td>All Flight Routes</td>
+                <td>Partner Hub</td>
+                <td>Android app</td>
+            </tr>
+            <tr>
+                <td>Privacy policy</td>
+                <td>Press</td>
+                <td></td>
+                <td>Advertise on HopAway</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Cookie policy</td>
+                <td>Blog</td>
+                <td></td>
+                <td>Affiliates</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Terms of use</td>
+                <td>PointsMAX</td>
+                <td></td>
+                <td>HopAway API Documentation</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Grievance officer</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr> 
+                <td>Manage cookie settings</td>
+            </tr>
+            <tr>
+                <td>Digital Services Act (EU)</td>
+            </tr>
+            <tr>
+                <td>Content guidelines & reporting</td>
+            </tr>
+            <tr>
+                <td>Modern Slavery Statement</td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+</div>
+<div class="container">
+    <div class="destinations">
+        <div class="row">
+    <div class="col-sm-2">
+         <span><b>Destination Cities</b></span><br>
+<label><b>Asia</b></label><br>
+<label>Bali Hotels</label><br>
+<label>Bandung Hotels</label><br>
+<label>Bangkok Hotels</label><br> 
+<label>Boracay Island Hotels</label> <br>
+<label>Busan Hotels</label> <br>
+<label>Cebu Hotels</label> <br>
+<label>Chiang Mai Hotels</label> <br>
+<label>Da Nang Hotels</label> <br>
+<label>Fukuoka Hotels</label> <br>
+<label>Hanoi Hotels</label> <br>
+<label>Hat Yai Hotels</label> <br>
+<label>Ho Chi Minh City Hotels</label> <br>
+<label>Hoi An Hotels</label> <br>
+<label>Hong Kong Hotels</label> <br>
+<label>Hua Hin Hotels</label> <br>
+    </div>
+<div class="col-sm-2">
+    Malacca Hotels <br>
+Manila Hotels <br>
+Nagoya Hotels <br>
+Nha Trang Hotels <br>
+Okinawa Hotels <br>
+Osaka Hotels <br>
+Pattaya Hotels <br>
+Penang Hotels <br>
+Phuket Hotels <br>
+Sapporo Hotels <br>
+Seoul Hotels <br>
+Shanghai Hotels <br>
+Singapore Hotels <br>
+Surabaya Hotels <br>
+Taichung Hotels <br>
+Tainan Hotels <br>
+Taipei Hotels <br>
+<!-- Tokyo Hotels <br> -->
+</div>
+<div class="col-sm-2">
+    <b>Countries & Territories</b> <br>
+<b>Africa </b> <br>
+Morocco Hotels <br>
+South Africa Hotels <br>
+<b>Americas</b> <br>
+Argentina Hotels <br>
+Brazil Hotels <br>
+Canada Hotels <br>
+Mexico Hotels <br>
+United States Hotels <br>
+Venezuela Hotels <br>
+<b>Asia</b> <br>
+Cambodia Hotels <br>
+China Hotels <br>
+India Hotels <br>
+Indonesia Hotels <br>
+Japan Hotels <br>
+</div>
+<div class="col-sm-2">
+   <b> Europe </b> <br>
+Austria Hotels <br>
+Czech Republic Hotels <br>
+Denmark Hotels <br>
+Finland Hotels <br>
+France Hotels <br>
+Germany Hotels <br>
+Greece Hotels <br>
+Hungary Hotels <br>
+Ireland Hotels <br>
+Italy Hotels <br>
+Netherlands Hotels <br>
+Russia Hotels <br>
+Spain Hotels <br>
+Sweden Hotels <br>
+Switzerland Hotels <br>
+United Kingdom Hotels <br>
+</div>
+<div class="col-sm-2">
+   <b> Destination Guides </b> <br>
+Destination Guides Home <br>
+<b>Asia</b> <br>
+Bali Guide <br>
+Visit Southeast Asia <br>
+Hong Kong Guide <br>
+Jakarta Guide <br>
+Jeju Island Guide <br>
+Kuala Lumpur Guide <br>
+Kyoto Guide <br>
+Kyushu Guide <br>
+Malacca Guide <br>
+Philippines Guide <br>
+Nara Guide <br>
+Osaka Guide <br>
+Phuket Guide <br>
+Sapporo Guide <br>
+</div>
+<div class="col-sm-2">
+    <b>HopAway Homes</b> <br>
+<b>Asia Apartments </b> <br>
+Bangkok Apartments <br>
+Kuala Lumpur Apartments <br>
+Manila Apartments <br>
+Osaka Apartments <br>
+Pattaya Apartments <br>
+Tokyo Apartments <br>
+<b>Asia Bungalows </b> <br>
+Bali Bungalows <br>
+Koh Kood Bungalows <br>
+Koh Lanta Bungalows <br>
+Koh Phangan Bungalows <br>
+Koh Samet Bungalows <br>
+<!-- Phu Quoc Island Bungalows <br> -->
+<b>Asia Villas</b> <br>
+Bali Villas <br>
+Phuket Villas <br>
+</div>
+        </div>
+    </div>
+</div>
+<div class="container-fluid foo">
+    <div class="foo">
+    <footer class="col-xs-12" align="center">
+        <p>All material herein © 2005–2026 HopAway Company Pte. Ltd. All Rights Reserved.</p>
+        <p>HopAway is part of Booking Holdings Inc., the world leader in online travel & related services.</p>
+</footer>
+</div>
+</div>
+</body>
